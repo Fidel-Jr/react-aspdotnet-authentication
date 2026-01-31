@@ -1,0 +1,4 @@
+# React / Node
+node_modules/
+build/
+.env
